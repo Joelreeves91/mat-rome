@@ -1,4 +1,4 @@
-const CACHE = 'toni-chicago-2026-v1';
+const CACHE = 'mat-abingdon';
 const PRECACHE = ['/', '/manifest.json', '/icon-192.png', '/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(PRECACHE).catch(()=>{})).then(()=>self.skipWaiting()));
