@@ -350,7 +350,7 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15
     <span>VDOT 41-44</span><span>MHR 190</span><span>Karvonen (HRR)</span><span>Sun 18 Oct 2026</span>
   </div>
 
-  <!-- Countdown — datetime updated in JS at bottom -->
+  <!-- Countdown – datetime updated in JS at bottom -->
   <div style="display:flex;gap:0;background:var(--card);border-radius:10px;margin-bottom:14px;overflow:hidden">
     <div style="flex:1;text-align:center;padding:10px 0;border-right:1px solid var(--border)">
       <div id="cdDays" style="font-family:var(--display);font-size:1.7rem;font-weight:900;color:var(--easy-col);line-height:1">--</div>
@@ -383,7 +383,7 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15
   </div>
 </div>
 
-<!-- Tab bar — do not change -->
+<!-- Tab bar – do not change -->
 <nav class="tab-bar">
   <div class="tab-inner">
     <button class="tab-btn active" onclick="switchTab('today',this)">Today</button>
@@ -395,7 +395,7 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15
 </nav>
 
 <!-- ══════════════════════════════════════════════
-     PLAN — update chip label text only (Wk X–X)
+     PLAN – update chip label text only (Wk X–X)
      Keep class names base/threshold-ph/specific/taper
      ══════════════════════════════════════════════ -->
 <div id="panel-today" class="panel active"></div>
@@ -417,12 +417,12 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15
   </div>
   <div class="paces-intro">10K 48:53 (Jun) and 5K 22:13 (May) indicate <strong>VDOT 41–44</strong>. Your marathon, 4:45 in April, sits well below that, and the gap is endurance, not speed. We target <strong>3:57–3:59:30</strong>, a sub-4 built on the 5K and 10K engine you already have plus 17 weeks of marathon-specific endurance.</div>
   <div class="pace-cards">
-    <div class="pace-card"><div class="pace-name">Recovery</div><div class="pace-val vc-dim">HR &lt;142</div><div class="pace-sub">~7:00+/km · rest day flush jogs</div></div>
-    <div class="pace-card"><div class="pace-name">Easy / Long Run</div><div class="pace-val vc-easy">HR 142–160</div><div class="pace-sub">~6:15–6:55/km currently · HR controls, pace describes</div></div>
-    <div class="pace-card"><div class="pace-name">Marathon Pace</div><div class="pace-val vc-mp">5:37–5:41/km</div><div class="pace-sub">Goal A 3:57 / B 3:59:30 · HR 162–170 (Z2)</div></div>
-    <div class="pace-card"><div class="pace-name">Threshold Tier 1</div><div class="pace-val vc-thr">5:00–5:05/km</div><div class="pace-sub">Weeks 3–4 · HR 172–179</div></div>
-    <div class="pace-card"><div class="pace-name">Threshold Tier 2</div><div class="pace-val vc-thr">4:55–5:00/km</div><div class="pace-sub">Weeks 5–9 · HR 172–179</div></div>
-    <div class="pace-card"><div class="pace-name">Threshold Tier 3</div><div class="pace-val vc-thr">4:50–4:55/km</div><div class="pace-sub">Weeks 10–13 · HR 172–179</div></div>
+    <div class="pace-card"><div class="pace-name">Recovery</div><div class="pace-val vc-dim">HR &lt;135</div><div class="pace-sub">~7:00+/km · rest day flush jogs</div></div>
+    <div class="pace-card"><div class="pace-name">Easy / Long Run</div><div class="pace-val vc-easy">HR 135–154</div><div class="pace-sub">~6:20–7:00/km currently · HR controls, pace describes</div></div>
+    <div class="pace-card"><div class="pace-name">Marathon Pace</div><div class="pace-val vc-mp">5:37–5:41/km</div><div class="pace-sub">Goal A 3:57 / B 3:59:30 · HR 158–167 (Z2)</div></div>
+    <div class="pace-card"><div class="pace-name">Threshold Tier 1</div><div class="pace-val vc-thr">5:00–5:05/km</div><div class="pace-sub">Weeks 3–4 · HR 168–176</div></div>
+    <div class="pace-card"><div class="pace-name">Threshold Tier 2</div><div class="pace-val vc-thr">4:55–5:00/km</div><div class="pace-sub">Weeks 5–9 · HR 168–176</div></div>
+    <div class="pace-card"><div class="pace-name">Threshold Tier 3</div><div class="pace-val vc-thr">4:50–4:55/km</div><div class="pace-sub">Weeks 10–13 · HR 168–176</div></div>
     <div class="pace-card"><div class="pace-name">Threshold Tier 4</div><div class="pace-val vc-thr">4:48–4:52/km</div><div class="pace-sub">Weeks 14–15 sharpener · peak pace</div></div>
     <div class="pace-card"><div class="pace-name">Strides</div><div class="pace-val vc-spec">~4:00 feel</div><div class="pace-sub">Effort-based · neuromuscular</div></div>
     <div class="pace-card"><div class="pace-name">B-Race 10k Target</div><div class="pace-val vc-mp">Sub-48:00</div><div class="pace-sub">Sun 9 Aug · full effort, hilly</div></div>
@@ -437,12 +437,12 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15
   </table>
   <div class="zones-title">Heart Rate Zones · Karvonen (MHR 190 / RHR 53)</div>
   <div class="zone-rows">
-    <div class="zone-row zR"><div class="zone-num">R</div><div><div class="zone-name-text">Recovery</div><div class="zone-sub-text">Rest days, very easy jogs</div></div><div class="zone-bpm">&lt;142</div></div>
-    <div class="zone-row z1"><div class="zone-num">1</div><div><div class="zone-name-text">Aerobic Endurance</div><div class="zone-sub-text">Easy runs, long runs</div></div><div class="zone-bpm">142–160</div></div>
-    <div class="zone-row z2"><div class="zone-num">2</div><div><div class="zone-name-text">Aerobic Power</div><div class="zone-sub-text">Steady state, MP segments</div></div><div class="zone-bpm">161–171</div></div>
-    <div class="zone-row z3"><div class="zone-num">3</div><div><div class="zone-name-text">Threshold</div><div class="zone-sub-text">T-pace sessions</div></div><div class="zone-bpm">172–179</div></div>
-    <div class="zone-row z4"><div class="zone-num">4</div><div><div class="zone-name-text">Anaerobic Endurance</div><div class="zone-sub-text">Strides ceiling · brief</div></div><div class="zone-bpm">180–186</div></div>
-    <div class="zone-row z5"><div class="zone-num">5</div><div><div class="zone-name-text">Anaerobic Power</div><div class="zone-sub-text">Not used this block</div></div><div class="zone-bpm">187+</div></div>
+    <div class="zone-row zR"><div class="zone-num">R</div><div><div class="zone-name-text">Recovery</div><div class="zone-sub-text">Very easy jogs · under 60% HRR</div></div><div class="zone-bpm">&lt;135</div></div>
+    <div class="zone-row z1"><div class="zone-num">1</div><div><div class="zone-name-text">Aerobic Endurance</div><div class="zone-sub-text">Easy and long runs · 60–74% HRR</div></div><div class="zone-bpm">135–154</div></div>
+    <div class="zone-row z2"><div class="zone-num">2</div><div><div class="zone-name-text">Aerobic Power</div><div class="zone-sub-text">Steady, MP segments · 74–84% HRR</div></div><div class="zone-bpm">155–167</div></div>
+    <div class="zone-row z3"><div class="zone-num">3</div><div><div class="zone-name-text">Threshold</div><div class="zone-sub-text">T-pace sessions · 84–90% HRR</div></div><div class="zone-bpm">168–176</div></div>
+    <div class="zone-row z4"><div class="zone-num">4</div><div><div class="zone-name-text">Anaerobic Endurance</div><div class="zone-sub-text">Strides ceiling · 90–96% HRR</div></div><div class="zone-bpm">177–185</div></div>
+    <div class="zone-row z5"><div class="zone-num">5</div><div><div class="zone-name-text">Anaerobic Power</div><div class="zone-sub-text">Not used this block · 96%+ HRR</div></div><div class="zone-bpm">186+</div></div>
   </div>
   <div class="callout blue" style="margin-top:14px"><p><strong>Why no interval sessions?</strong> Marathon energy is ~99% aerobic, and your limiter is endurance, not top-end speed, your 5K already sits at VDOT 44. Dedicated intervals would add 48–72hr of recovery cost competing directly with the volume and threshold work that actually move a marathon. Strides keep the legs sharp at almost no cost.</p></div>
 </div>
@@ -537,17 +537,20 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15
       <tr><td><strong>Start −20min</strong></td><td>Stop drinking. Final toilet. Move to the start.</td></tr>
       <tr><td><strong>Start −5min</strong></td><td>Visualise km 0–8: controlled, 5:43/km, settle in.</td></tr></table>
     </div>
-    <div class="n-card"><h3>Race Pacing · 3-Phase Progressive</h3>
-      <div class="callout green"><p><strong>Phase 1 (km 0–8):</strong> 5:43/km. Disciplined and patient, let the early kms feel too easy. HR 158–166.</p></div>
-      <div class="callout yellow"><p><strong>Phase 2 (km 8–32):</strong> 5:38/km. Goal pace, lock the rhythm. Roll the undulations on effort, do not surge the climbs. HR 164–171.</p></div>
-      <div class="callout red"><p><strong>Phase 3 (km 32–42.2):</strong> hold or push. Defend 5:41/km. HR climbing into threshold here is correct.</p></div>
+    <div class="n-card"><h3>Race Pacing · 4-Phase Progressive</h3>
+      <div class="callout green"><p><strong>Phase 1 (km 0–5):</strong> 5:44/km. Controlled and patient, let the early kms feel too easy. HR upper Z1 (150–158).</p></div>
+      <div class="callout yellow"><p><strong>Phase 2 (km 5–21):</strong> 5:39/km. Settle into goal pace and lock the rhythm. HR Z2 (158–167).</p></div>
+      <div class="callout purple"><p><strong>Phase 3 (km 21–35):</strong> 5:38/km. Hold goal pace through the undulations, roll the rises on effort, do not surge the climbs. HR 162–170.</p></div>
+      <div class="callout red"><p><strong>Phase 4 (km 35–42.2):</strong> defend 5:39/km, push only if you genuinely have it. HR climbing into threshold here is correct.</p></div>
       <table class="n-table" style="margin-top:10px">
         <tr><th>Split</th><th>Target</th><th>Cumulative</th></tr>
-        <tr><td>0–8km</td><td class="mono">5:43</td><td class="mono">0:45:44</td></tr>
-        <tr><td><strong>HM split</strong></td><td></td><td class="mono"><strong>~1:59:31</strong></td></tr>
-        <tr><td>8–32km</td><td class="mono">5:38/km</td><td class="mono">~3:00:56</td></tr>
-        <tr><td>32–42.2km</td><td class="mono">hold or push</td><td class="mono"><strong>~3:58:52</strong></td></tr>
+        <tr><td>0–5km</td><td class="mono">5:44</td><td class="mono">0:28:40</td></tr>
+        <tr><td>5–21km</td><td class="mono">5:39/km</td><td class="mono">~1:59:04</td></tr>
+        <tr><td><strong>HM split</strong></td><td></td><td class="mono"><strong>~1:59:37</strong></td></tr>
+        <tr><td>21–35km</td><td class="mono">5:38/km</td><td class="mono">~3:17:56</td></tr>
+        <tr><td>35–42.2km</td><td class="mono">defend / push</td><td class="mono"><strong>~3:58:35</strong></td></tr>
       </table>
+      <div class="callout blue"><p><strong>Controlled, not a negative split.</strong> This is your first serious sub-4, so the model is even-paced execution off a controlled opening, not a committed negative split. Hold goal pace honestly through the middle and let Phase 4 be a defence. The four phases are about finer control of the undulations, not chasing a fast back half.</p></div>
       <div class="callout amber"><p><strong>The HM split will read around 1:59–2:00. Do not panic.</strong> That is the correct first half of a sub-4 run off this strategy. Do not chase a faster first half.</p></div>
       <div class="callout blue"><p><strong>Two laps, gently undulating.</strong> Abingdon is not flat. Pace by effort over the rises, let gravity give you the descents, and judge the average over each km rather than chasing the instant pace up every hill.</p></div>
     </div>
@@ -599,7 +602,7 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15
   </div>
 </div>
 
-<!-- Bottom sheet — do not change -->
+<!-- Bottom sheet – do not change -->
 <div class="sheet-overlay" id="sheetOverlay" onclick="closeSheet()"></div>
 <div class="bottom-sheet" id="bottomSheet">
   <div class="sheet-handle"></div>
@@ -617,7 +620,7 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15
   <span class="save-status" id="saveStatus"></span>
 </div>
 
-<!-- Firebase — do not change CDN URLs or config -->
+<!-- Firebase – do not change CDN URLs or config -->
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
 <script>
@@ -660,8 +663,13 @@ const PLAN_DATA = [
             "title": "Strength A · Lower",
             "sub": "Knee and Achilles focus · no run today",
             "steps": [
-              "e:Full session in the Strength tab → Session A",
-              "n:Comes the day after the long run. Keep RPE moderate, movement quality over load. Eccentric calf raises every session, non-negotiable."
+              "e:Eccentric calf raise off step · 3 × 15 · slow lower, non-negotiable",
+              "e:Box squat or goblet squat · 3 × 8-10",
+              "e:Romanian deadlift · 3 × 8",
+              "e:Step-down off a low box · 3 × 10/leg",
+              "e:Single-leg glute bridge · 3 × 12/leg",
+              "e:Tibialis raise · 3 × 20",
+              "e:Dead bug · 3 × 8/side"
             ],
             "note": "Built around the old-knee and Achilles history. If a knee is sore going in, drop the squat pattern and keep the calf, hip and core work."
           }
@@ -675,11 +683,11 @@ const PLAN_DATA = [
             "id": "w1-tue-e",
             "km": 10.0,
             "title": "Easy Run · 10km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:10km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:10km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -691,11 +699,11 @@ const PLAN_DATA = [
             "id": "w1-wed-e",
             "km": 12.0,
             "title": "Easy Run · 12km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:12km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:12km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -707,11 +715,11 @@ const PLAN_DATA = [
             "id": "w1-thu-e",
             "km": 10.0,
             "title": "Easy Run · 10km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:10km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:10km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -729,8 +737,12 @@ const PLAN_DATA = [
             "title": "Strength B · Upper",
             "sub": "Mass maintenance · does not fatigue the legs",
             "steps": [
-              "e:Full session in the Strength tab → Session B",
-              "n:Saturday is your rest-from-running day. Upper body only, it leaves the legs fresh for Sunday's long run."
+              "e:Bench press or DB chest press · 4 × 6-8",
+              "e:Chest-supported row · 4 × 8",
+              "e:Overhead press · 3 × 8",
+              "e:Lat pulldown or pull-up · 3 × 8",
+              "e:Face pull · 3 × 15",
+              "e:EZ curl + triceps pushdown superset · 3 × 10"
             ],
             "note": "Upper body does not touch running tissue, so it sits safely the day before the long run."
           }
@@ -744,9 +756,9 @@ const PLAN_DATA = [
             "id": "w1-sun-lr",
             "km": 14.0,
             "title": "Long Run · 14km",
-            "sub": "Easy · HR 142-160",
+            "sub": "Easy · HR 135-154",
             "steps": [
-              "r:14km easy · HR 142-160 (Z1) · time on feet, no pace target"
+              "r:14km easy · HR 135-154 (Z1) · time on feet, no pace target"
             ],
             "note": "Aerobic base. Keep it genuinely easy, adaptation comes from duration not effort. Fuel from 60min: a gel every 30-35min."
           }
@@ -772,8 +784,13 @@ const PLAN_DATA = [
             "title": "Strength A · Lower",
             "sub": "Knee and Achilles focus · no run today",
             "steps": [
-              "e:Full session in the Strength tab → Session A",
-              "n:Comes the day after the long run. Keep RPE moderate, movement quality over load. Eccentric calf raises every session, non-negotiable."
+              "e:Eccentric calf raise off step · 3 × 15 · slow lower, non-negotiable",
+              "e:Box squat or goblet squat · 3 × 8-10",
+              "e:Romanian deadlift · 3 × 8",
+              "e:Step-down off a low box · 3 × 10/leg",
+              "e:Single-leg glute bridge · 3 × 12/leg",
+              "e:Tibialis raise · 3 × 20",
+              "e:Dead bug · 3 × 8/side"
             ],
             "note": "Built around the old-knee and Achilles history. If a knee is sore going in, drop the squat pattern and keep the calf, hip and core work."
           }
@@ -787,12 +804,12 @@ const PLAN_DATA = [
             "id": "w2-tue-e",
             "km": 11.0,
             "title": "Easy Run · 11km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:11km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:11km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -804,11 +821,11 @@ const PLAN_DATA = [
             "id": "w2-wed-e",
             "km": 12.0,
             "title": "Easy Run · 12km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:12km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:12km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -820,11 +837,11 @@ const PLAN_DATA = [
             "id": "w2-thu-e",
             "km": 11.0,
             "title": "Easy Run · 11km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:11km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:11km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -842,8 +859,12 @@ const PLAN_DATA = [
             "title": "Strength B · Upper",
             "sub": "Mass maintenance · does not fatigue the legs",
             "steps": [
-              "e:Full session in the Strength tab → Session B",
-              "n:Saturday is your rest-from-running day. Upper body only, it leaves the legs fresh for Sunday's long run."
+              "e:Bench press or DB chest press · 4 × 6-8",
+              "e:Chest-supported row · 4 × 8",
+              "e:Overhead press · 3 × 8",
+              "e:Lat pulldown or pull-up · 3 × 8",
+              "e:Face pull · 3 × 15",
+              "e:EZ curl + triceps pushdown superset · 3 × 10"
             ],
             "note": "Upper body does not touch running tissue, so it sits safely the day before the long run."
           }
@@ -857,9 +878,9 @@ const PLAN_DATA = [
             "id": "w2-sun-lr",
             "km": 16.0,
             "title": "Long Run · 16km",
-            "sub": "Easy · HR 142-160",
+            "sub": "Easy · HR 135-154",
             "steps": [
-              "r:16km easy · HR 142-160 (Z1) · time on feet, no pace target"
+              "r:16km easy · HR 135-154 (Z1) · time on feet, no pace target"
             ],
             "note": "Aerobic base. Keep it genuinely easy, adaptation comes from duration not effort. Fuel from 60min: a gel every 30-35min."
           }
@@ -885,8 +906,13 @@ const PLAN_DATA = [
             "title": "Strength A · Lower",
             "sub": "Knee and Achilles focus · no run today",
             "steps": [
-              "e:Full session in the Strength tab → Session A",
-              "n:Comes the day after the long run. Keep RPE moderate, movement quality over load. Eccentric calf raises every session, non-negotiable."
+              "e:Eccentric calf raise off step · 3 × 15 · slow lower, non-negotiable",
+              "e:Box squat or goblet squat · 3 × 8-10",
+              "e:Romanian deadlift · 3 × 8",
+              "e:Step-down off a low box · 3 × 10/leg",
+              "e:Single-leg glute bridge · 3 × 12/leg",
+              "e:Tibialis raise · 3 × 20",
+              "e:Dead bug · 3 × 8/side"
             ],
             "note": "Built around the old-knee and Achilles history. If a knee is sore going in, drop the squat pattern and keep the calf, hip and core work."
           }
@@ -900,12 +926,12 @@ const PLAN_DATA = [
             "id": "w3-tue-e",
             "km": 12.0,
             "title": "Easy Run · 12km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:12km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:12km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -920,7 +946,7 @@ const PLAN_DATA = [
             "sub": "3×6min @ 5:02/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:3 × 6min @ 5:02/km (HR 172-179) · 90s jog recovery",
+              "s:3 × 6min @ 5:02/km (HR 168-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -935,11 +961,11 @@ const PLAN_DATA = [
             "id": "w3-thu-e",
             "km": 12.0,
             "title": "Easy Run · 12km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:12km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:12km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -957,8 +983,12 @@ const PLAN_DATA = [
             "title": "Strength B · Upper",
             "sub": "Mass maintenance · does not fatigue the legs",
             "steps": [
-              "e:Full session in the Strength tab → Session B",
-              "n:Saturday is your rest-from-running day. Upper body only, it leaves the legs fresh for Sunday's long run."
+              "e:Bench press or DB chest press · 4 × 6-8",
+              "e:Chest-supported row · 4 × 8",
+              "e:Overhead press · 3 × 8",
+              "e:Lat pulldown or pull-up · 3 × 8",
+              "e:Face pull · 3 × 15",
+              "e:EZ curl + triceps pushdown superset · 3 × 10"
             ],
             "note": "Upper body does not touch running tissue, so it sits safely the day before the long run."
           }
@@ -972,9 +1002,9 @@ const PLAN_DATA = [
             "id": "w3-sun-lr",
             "km": 18.0,
             "title": "Long Run · 18km",
-            "sub": "Easy · HR 142-160",
+            "sub": "Easy · HR 135-154",
             "steps": [
-              "r:18km easy · HR 142-160 (Z1) · time on feet, no pace target"
+              "r:18km easy · HR 135-154 (Z1) · time on feet, no pace target"
             ],
             "note": "Aerobic base. Keep it genuinely easy, adaptation comes from duration not effort. Fuel from 60min: a gel every 30-35min."
           }
@@ -1000,8 +1030,13 @@ const PLAN_DATA = [
             "title": "Strength A · Lower · reduced load",
             "sub": "Knee and Achilles focus · no run today",
             "steps": [
-              "e:Full session in the Strength tab → Session A",
-              "n:Comes the day after the long run. Keep RPE moderate, movement quality over load. Eccentric calf raises every session, non-negotiable."
+              "e:Eccentric calf raise off step · 3 × 15 · slow lower, non-negotiable",
+              "e:Box squat or goblet squat · 3 × 8-10",
+              "e:Romanian deadlift · 3 × 8",
+              "e:Step-down off a low box · 3 × 10/leg",
+              "e:Single-leg glute bridge · 3 × 12/leg",
+              "e:Tibialis raise · 3 × 20",
+              "e:Dead bug · 3 × 8/side"
             ],
             "note": "Built around the old-knee and Achilles history. If a knee is sore going in, drop the squat pattern and keep the calf, hip and core work."
           }
@@ -1015,12 +1050,12 @@ const PLAN_DATA = [
             "id": "w4-tue-e",
             "km": 9.0,
             "title": "Easy Run · 9km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:9km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:9km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1032,11 +1067,11 @@ const PLAN_DATA = [
             "id": "w4-wed-e",
             "km": 9.0,
             "title": "Easy Run · 9km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:9km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:9km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1048,11 +1083,11 @@ const PLAN_DATA = [
             "id": "w4-thu-e",
             "km": 8.0,
             "title": "Easy Run · 8km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:8km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:8km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1070,8 +1105,12 @@ const PLAN_DATA = [
             "title": "Strength B · Upper · reduced load",
             "sub": "Mass maintenance · does not fatigue the legs",
             "steps": [
-              "e:Full session in the Strength tab → Session B",
-              "n:Saturday is your rest-from-running day. Upper body only, it leaves the legs fresh for Sunday's long run."
+              "e:Bench press or DB chest press · 4 × 6-8",
+              "e:Chest-supported row · 4 × 8",
+              "e:Overhead press · 3 × 8",
+              "e:Lat pulldown or pull-up · 3 × 8",
+              "e:Face pull · 3 × 15",
+              "e:EZ curl + triceps pushdown superset · 3 × 10"
             ],
             "note": "Upper body does not touch running tissue, so it sits safely the day before the long run."
           }
@@ -1085,9 +1124,9 @@ const PLAN_DATA = [
             "id": "w4-sun-lr",
             "km": 13.0,
             "title": "Long Run · 13km",
-            "sub": "Easy · HR 142-160",
+            "sub": "Easy · HR 135-154",
             "steps": [
-              "r:13km easy · HR 142-160 (Z1) · time on feet, no pace target"
+              "r:13km easy · HR 135-154 (Z1) · time on feet, no pace target"
             ],
             "note": "Aerobic base. Keep it genuinely easy, adaptation comes from duration not effort. Fuel from 60min: a gel every 30-35min."
           }
@@ -1113,8 +1152,13 @@ const PLAN_DATA = [
             "title": "Strength A · Lower",
             "sub": "Knee and Achilles focus · no run today",
             "steps": [
-              "e:Full session in the Strength tab → Session A",
-              "n:Comes the day after the long run. Keep RPE moderate, movement quality over load. Eccentric calf raises every session, non-negotiable."
+              "e:Eccentric calf raise off step · 3 × 15 · slow lower, non-negotiable",
+              "e:Box squat or goblet squat · 3 × 8-10",
+              "e:Romanian deadlift · 3 × 8",
+              "e:Step-down off a low box · 3 × 10/leg",
+              "e:Single-leg glute bridge · 3 × 12/leg",
+              "e:Tibialis raise · 3 × 20",
+              "e:Dead bug · 3 × 8/side"
             ],
             "note": "Built around the old-knee and Achilles history. If a knee is sore going in, drop the squat pattern and keep the calf, hip and core work."
           }
@@ -1128,12 +1172,12 @@ const PLAN_DATA = [
             "id": "w5-tue-e",
             "km": 12.0,
             "title": "Easy Run · 12km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:12km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:12km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1148,7 +1192,7 @@ const PLAN_DATA = [
             "sub": "4×6min @ 4:57/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:4 × 6min @ 4:57/km (HR 172-179) · 90s jog recovery",
+              "s:4 × 6min @ 4:57/km (HR 168-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -1163,11 +1207,11 @@ const PLAN_DATA = [
             "id": "w5-thu-e",
             "km": 11.0,
             "title": "Easy Run · 11km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:11km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:11km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1185,8 +1229,12 @@ const PLAN_DATA = [
             "title": "Strength B · Upper",
             "sub": "Mass maintenance · does not fatigue the legs",
             "steps": [
-              "e:Full session in the Strength tab → Session B",
-              "n:Saturday is your rest-from-running day. Upper body only, it leaves the legs fresh for Sunday's long run."
+              "e:Bench press or DB chest press · 4 × 6-8",
+              "e:Chest-supported row · 4 × 8",
+              "e:Overhead press · 3 × 8",
+              "e:Lat pulldown or pull-up · 3 × 8",
+              "e:Face pull · 3 × 15",
+              "e:EZ curl + triceps pushdown superset · 3 × 10"
             ],
             "note": "Upper body does not touch running tissue, so it sits safely the day before the long run."
           }
@@ -1200,9 +1248,9 @@ const PLAN_DATA = [
             "id": "w5-sun-lr",
             "km": 19.0,
             "title": "Long Run · 19km",
-            "sub": "Easy · HR 142-160",
+            "sub": "Easy · HR 135-154",
             "steps": [
-              "r:19km easy · HR 142-160 (Z1) · time on feet, no pace target"
+              "r:19km easy · HR 135-154 (Z1) · time on feet, no pace target"
             ],
             "note": "Aerobic base. Keep it genuinely easy, adaptation comes from duration not effort. Fuel from 60min: a gel every 30-35min."
           }
@@ -1228,8 +1276,13 @@ const PLAN_DATA = [
             "title": "Strength A · Lower",
             "sub": "Knee and Achilles focus · no run today",
             "steps": [
-              "e:Full session in the Strength tab → Session A",
-              "n:Comes the day after the long run. Keep RPE moderate, movement quality over load. Eccentric calf raises every session, non-negotiable."
+              "e:Eccentric calf raise off step · 3 × 15 · slow lower, non-negotiable",
+              "e:Box squat or goblet squat · 3 × 8-10",
+              "e:Romanian deadlift · 3 × 8",
+              "e:Step-down off a low box · 3 × 10/leg",
+              "e:Single-leg glute bridge · 3 × 12/leg",
+              "e:Tibialis raise · 3 × 20",
+              "e:Dead bug · 3 × 8/side"
             ],
             "note": "Built around the old-knee and Achilles history. If a knee is sore going in, drop the squat pattern and keep the calf, hip and core work."
           }
@@ -1243,12 +1296,12 @@ const PLAN_DATA = [
             "id": "w6-tue-e",
             "km": 12.0,
             "title": "Easy Run · 12km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:12km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:12km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1263,7 +1316,7 @@ const PLAN_DATA = [
             "sub": "3×10min @ 5:00/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:3 × 10min @ 5:00/km (HR 172-179) · 2min jog recovery",
+              "s:3 × 10min @ 5:00/km (HR 168-176) · 2min jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -1278,11 +1331,11 @@ const PLAN_DATA = [
             "id": "w6-thu-e",
             "km": 11.0,
             "title": "Easy Run · 11km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:11km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:11km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1300,8 +1353,12 @@ const PLAN_DATA = [
             "title": "Strength B · Upper",
             "sub": "Mass maintenance · does not fatigue the legs",
             "steps": [
-              "e:Full session in the Strength tab → Session B",
-              "n:Saturday is your rest-from-running day. Upper body only, it leaves the legs fresh for Sunday's long run."
+              "e:Bench press or DB chest press · 4 × 6-8",
+              "e:Chest-supported row · 4 × 8",
+              "e:Overhead press · 3 × 8",
+              "e:Lat pulldown or pull-up · 3 × 8",
+              "e:Face pull · 3 × 15",
+              "e:EZ curl + triceps pushdown superset · 3 × 10"
             ],
             "note": "Upper body does not touch running tissue, so it sits safely the day before the long run."
           }
@@ -1317,8 +1374,8 @@ const PLAN_DATA = [
             "title": "Long Run · 19km",
             "sub": "14km easy + 5km @ MP 5:39/km",
             "steps": [
-              "r:14km easy · HR 142-160 (Z1) · settle and stay relaxed",
-              "s:5km @ marathon pace 5:39/km (HR 162-170, Z2) · finish strong not spent"
+              "r:14km easy · HR 135-154 (Z1) · settle and stay relaxed",
+              "s:5km @ marathon pace 5:39/km (HR 158-167, Z2) · finish strong not spent"
             ],
             "note": "MP block is pace-controlled at target, easy portion is HR-controlled. Cardiac drift in the final stretch at steady pace is normal, do not fight it. This is the session that builds the marathon."
           }
@@ -1346,12 +1403,12 @@ const PLAN_DATA = [
             "id": "w7-tue-e",
             "km": 8.0,
             "title": "Easy Run · 8km",
-            "sub": "Zone 1 · HR 142-160 + 5 strides",
+            "sub": "Zone 1 · HR 135-154 + 5 strides",
             "steps": [
-              "r:8km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:8km easy · HR 135-154 (Z1) · conversational throughout",
               "s:5 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1363,11 +1420,11 @@ const PLAN_DATA = [
             "id": "w7-wed-e",
             "km": 9.0,
             "title": "Easy Run · 9km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:9km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:9km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1379,12 +1436,12 @@ const PLAN_DATA = [
             "id": "w7-thu-e",
             "km": 7.0,
             "title": "Easy Run · 7km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:7km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:7km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1434,8 +1491,13 @@ const PLAN_DATA = [
             "title": "Strength A · Lower · reduced load",
             "sub": "Knee and Achilles focus · no run today",
             "steps": [
-              "e:Full session in the Strength tab → Session A",
-              "n:Comes the day after the long run. Keep RPE moderate, movement quality over load. Eccentric calf raises every session, non-negotiable."
+              "e:Eccentric calf raise off step · 3 × 15 · slow lower, non-negotiable",
+              "e:Box squat or goblet squat · 3 × 8-10",
+              "e:Romanian deadlift · 3 × 8",
+              "e:Step-down off a low box · 3 × 10/leg",
+              "e:Single-leg glute bridge · 3 × 12/leg",
+              "e:Tibialis raise · 3 × 20",
+              "e:Dead bug · 3 × 8/side"
             ],
             "note": "Built around the old-knee and Achilles history. If a knee is sore going in, drop the squat pattern and keep the calf, hip and core work."
           }
@@ -1465,11 +1527,11 @@ const PLAN_DATA = [
             "id": "w8-wed-e",
             "km": 9.0,
             "title": "Easy Run · 9km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:9km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:9km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1481,12 +1543,12 @@ const PLAN_DATA = [
             "id": "w8-thu-e",
             "km": 9.0,
             "title": "Easy Run · 9km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:9km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:9km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1504,8 +1566,12 @@ const PLAN_DATA = [
             "title": "Strength B · Upper",
             "sub": "Mass maintenance · does not fatigue the legs",
             "steps": [
-              "e:Full session in the Strength tab → Session B",
-              "n:Saturday is your rest-from-running day. Upper body only, it leaves the legs fresh for Sunday's long run."
+              "e:Bench press or DB chest press · 4 × 6-8",
+              "e:Chest-supported row · 4 × 8",
+              "e:Overhead press · 3 × 8",
+              "e:Lat pulldown or pull-up · 3 × 8",
+              "e:Face pull · 3 × 15",
+              "e:EZ curl + triceps pushdown superset · 3 × 10"
             ],
             "note": "Upper body does not touch running tissue, so it sits safely the day before the long run."
           }
@@ -1519,9 +1585,9 @@ const PLAN_DATA = [
             "id": "w8-sun-lr",
             "km": 16.0,
             "title": "Long Run · 16km",
-            "sub": "Easy · HR 142-160",
+            "sub": "Easy · HR 135-154",
             "steps": [
-              "r:16km easy · HR 142-160 (Z1) · time on feet, no pace target"
+              "r:16km easy · HR 135-154 (Z1) · time on feet, no pace target"
             ],
             "note": "Aerobic base. Keep it genuinely easy, adaptation comes from duration not effort. Fuel from 60min: a gel every 30-35min."
           }
@@ -1547,8 +1613,13 @@ const PLAN_DATA = [
             "title": "Strength A · Lower",
             "sub": "Knee and Achilles focus · no run today",
             "steps": [
-              "e:Full session in the Strength tab → Session A",
-              "n:Comes the day after the long run. Keep RPE moderate, movement quality over load. Eccentric calf raises every session, non-negotiable."
+              "e:Eccentric calf raise off step · 3 × 15 · slow lower, non-negotiable",
+              "e:Box squat or goblet squat · 3 × 8-10",
+              "e:Romanian deadlift · 3 × 8",
+              "e:Step-down off a low box · 3 × 10/leg",
+              "e:Single-leg glute bridge · 3 × 12/leg",
+              "e:Tibialis raise · 3 × 20",
+              "e:Dead bug · 3 × 8/side"
             ],
             "note": "Built around the old-knee and Achilles history. If a knee is sore going in, drop the squat pattern and keep the calf, hip and core work."
           }
@@ -1562,12 +1633,12 @@ const PLAN_DATA = [
             "id": "w9-tue-e",
             "km": 13.0,
             "title": "Easy Run · 13km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:13km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:13km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1582,7 +1653,7 @@ const PLAN_DATA = [
             "sub": "4×8min @ 4:57/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:4 × 8min @ 4:57/km (HR 172-179) · 90s jog recovery",
+              "s:4 × 8min @ 4:57/km (HR 168-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -1597,11 +1668,11 @@ const PLAN_DATA = [
             "id": "w9-thu-e",
             "km": 12.0,
             "title": "Easy Run · 12km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:12km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:12km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1619,8 +1690,12 @@ const PLAN_DATA = [
             "title": "Strength B · Upper",
             "sub": "Mass maintenance · does not fatigue the legs",
             "steps": [
-              "e:Full session in the Strength tab → Session B",
-              "n:Saturday is your rest-from-running day. Upper body only, it leaves the legs fresh for Sunday's long run."
+              "e:Bench press or DB chest press · 4 × 6-8",
+              "e:Chest-supported row · 4 × 8",
+              "e:Overhead press · 3 × 8",
+              "e:Lat pulldown or pull-up · 3 × 8",
+              "e:Face pull · 3 × 15",
+              "e:EZ curl + triceps pushdown superset · 3 × 10"
             ],
             "note": "Upper body does not touch running tissue, so it sits safely the day before the long run."
           }
@@ -1636,8 +1711,8 @@ const PLAN_DATA = [
             "title": "Long Run · 22km",
             "sub": "15km easy + 7km @ MP 5:39/km",
             "steps": [
-              "r:15km easy · HR 142-160 (Z1) · settle and stay relaxed",
-              "s:7km @ marathon pace 5:39/km (HR 162-170, Z2) · finish strong not spent"
+              "r:15km easy · HR 135-154 (Z1) · settle and stay relaxed",
+              "s:7km @ marathon pace 5:39/km (HR 158-167, Z2) · finish strong not spent"
             ],
             "note": "MP block is pace-controlled at target, easy portion is HR-controlled. Cardiac drift in the final stretch at steady pace is normal, do not fight it. This is the session that builds the marathon."
           }
@@ -1663,8 +1738,13 @@ const PLAN_DATA = [
             "title": "Strength A · Lower",
             "sub": "Knee and Achilles focus · no run today",
             "steps": [
-              "e:Full session in the Strength tab → Session A",
-              "n:Comes the day after the long run. Keep RPE moderate, movement quality over load. Eccentric calf raises every session, non-negotiable."
+              "e:Eccentric calf raise off step · 3 × 15 · slow lower, non-negotiable",
+              "e:Box squat or goblet squat · 3 × 8-10",
+              "e:Romanian deadlift · 3 × 8",
+              "e:Step-down off a low box · 3 × 10/leg",
+              "e:Single-leg glute bridge · 3 × 12/leg",
+              "e:Tibialis raise · 3 × 20",
+              "e:Dead bug · 3 × 8/side"
             ],
             "note": "Built around the old-knee and Achilles history. If a knee is sore going in, drop the squat pattern and keep the calf, hip and core work."
           }
@@ -1678,12 +1758,12 @@ const PLAN_DATA = [
             "id": "w10-tue-e",
             "km": 13.0,
             "title": "Easy Run · 13km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:13km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:13km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1698,7 +1778,7 @@ const PLAN_DATA = [
             "sub": "4×8min @ 4:52/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:4 × 8min @ 4:52/km (HR 172-179) · 90s jog recovery",
+              "s:4 × 8min @ 4:52/km (HR 168-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -1713,11 +1793,11 @@ const PLAN_DATA = [
             "id": "w10-thu-e",
             "km": 12.0,
             "title": "Easy Run · 12km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:12km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:12km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1735,8 +1815,12 @@ const PLAN_DATA = [
             "title": "Strength B · Upper",
             "sub": "Mass maintenance · does not fatigue the legs",
             "steps": [
-              "e:Full session in the Strength tab → Session B",
-              "n:Saturday is your rest-from-running day. Upper body only, it leaves the legs fresh for Sunday's long run."
+              "e:Bench press or DB chest press · 4 × 6-8",
+              "e:Chest-supported row · 4 × 8",
+              "e:Overhead press · 3 × 8",
+              "e:Lat pulldown or pull-up · 3 × 8",
+              "e:Face pull · 3 × 15",
+              "e:EZ curl + triceps pushdown superset · 3 × 10"
             ],
             "note": "Upper body does not touch running tissue, so it sits safely the day before the long run."
           }
@@ -1752,8 +1836,8 @@ const PLAN_DATA = [
             "title": "Long Run · 24km",
             "sub": "15km easy + 9km @ MP 5:39/km",
             "steps": [
-              "r:15km easy · HR 142-160 (Z1) · settle and stay relaxed",
-              "s:9km @ marathon pace 5:39/km (HR 162-170, Z2) · finish strong not spent"
+              "r:15km easy · HR 135-154 (Z1) · settle and stay relaxed",
+              "s:9km @ marathon pace 5:39/km (HR 158-167, Z2) · finish strong not spent"
             ],
             "note": "MP block is pace-controlled at target, easy portion is HR-controlled. Cardiac drift in the final stretch at steady pace is normal, do not fight it. This is the session that builds the marathon."
           }
@@ -1779,8 +1863,13 @@ const PLAN_DATA = [
             "title": "Strength A · Lower",
             "sub": "Knee and Achilles focus · no run today",
             "steps": [
-              "e:Full session in the Strength tab → Session A",
-              "n:Comes the day after the long run. Keep RPE moderate, movement quality over load. Eccentric calf raises every session, non-negotiable."
+              "e:Eccentric calf raise off step · 3 × 15 · slow lower, non-negotiable",
+              "e:Box squat or goblet squat · 3 × 8-10",
+              "e:Romanian deadlift · 3 × 8",
+              "e:Step-down off a low box · 3 × 10/leg",
+              "e:Single-leg glute bridge · 3 × 12/leg",
+              "e:Tibialis raise · 3 × 20",
+              "e:Dead bug · 3 × 8/side"
             ],
             "note": "Built around the old-knee and Achilles history. If a knee is sore going in, drop the squat pattern and keep the calf, hip and core work."
           }
@@ -1794,12 +1883,12 @@ const PLAN_DATA = [
             "id": "w11-tue-e",
             "km": 13.0,
             "title": "Easy Run · 13km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:13km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:13km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1814,7 +1903,7 @@ const PLAN_DATA = [
             "sub": "2×15min @ 4:55/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:2 × 15min @ 4:55/km (HR 172-179) · 3min jog recovery",
+              "s:2 × 15min @ 4:55/km (HR 168-176) · 3min jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -1829,11 +1918,11 @@ const PLAN_DATA = [
             "id": "w11-thu-e",
             "km": 12.0,
             "title": "Easy Run · 12km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:12km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:12km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1851,8 +1940,12 @@ const PLAN_DATA = [
             "title": "Strength B · Upper",
             "sub": "Mass maintenance · does not fatigue the legs",
             "steps": [
-              "e:Full session in the Strength tab → Session B",
-              "n:Saturday is your rest-from-running day. Upper body only, it leaves the legs fresh for Sunday's long run."
+              "e:Bench press or DB chest press · 4 × 6-8",
+              "e:Chest-supported row · 4 × 8",
+              "e:Overhead press · 3 × 8",
+              "e:Lat pulldown or pull-up · 3 × 8",
+              "e:Face pull · 3 × 15",
+              "e:EZ curl + triceps pushdown superset · 3 × 10"
             ],
             "note": "Upper body does not touch running tissue, so it sits safely the day before the long run."
           }
@@ -1868,8 +1961,8 @@ const PLAN_DATA = [
             "title": "Long Run · 26km",
             "sub": "14km easy + 12km @ MP 5:38/km",
             "steps": [
-              "r:14km easy · HR 142-160 (Z1) · settle and stay relaxed",
-              "s:12km @ marathon pace 5:38/km (HR 162-170, Z2) · finish strong not spent"
+              "r:14km easy · HR 135-154 (Z1) · settle and stay relaxed",
+              "s:12km @ marathon pace 5:38/km (HR 158-167, Z2) · finish strong not spent"
             ],
             "note": "MP block is pace-controlled at target, easy portion is HR-controlled. Cardiac drift in the final stretch at steady pace is normal, do not fight it. This is the session that builds the marathon."
           }
@@ -1895,8 +1988,13 @@ const PLAN_DATA = [
             "title": "Strength A · Lower · reduced load",
             "sub": "Knee and Achilles focus · no run today",
             "steps": [
-              "e:Full session in the Strength tab → Session A",
-              "n:Comes the day after the long run. Keep RPE moderate, movement quality over load. Eccentric calf raises every session, non-negotiable."
+              "e:Eccentric calf raise off step · 3 × 15 · slow lower, non-negotiable",
+              "e:Box squat or goblet squat · 3 × 8-10",
+              "e:Romanian deadlift · 3 × 8",
+              "e:Step-down off a low box · 3 × 10/leg",
+              "e:Single-leg glute bridge · 3 × 12/leg",
+              "e:Tibialis raise · 3 × 20",
+              "e:Dead bug · 3 × 8/side"
             ],
             "note": "Built around the old-knee and Achilles history. If a knee is sore going in, drop the squat pattern and keep the calf, hip and core work."
           }
@@ -1910,12 +2008,12 @@ const PLAN_DATA = [
             "id": "w12-tue-e",
             "km": 10.0,
             "title": "Easy Run · 10km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:10km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:10km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1930,7 +2028,7 @@ const PLAN_DATA = [
             "sub": "3×6min @ 4:52/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:3 × 6min @ 4:52/km (HR 172-179) · 90s jog recovery",
+              "s:3 × 6min @ 4:52/km (HR 168-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -1945,11 +2043,11 @@ const PLAN_DATA = [
             "id": "w12-thu-e",
             "km": 9.0,
             "title": "Easy Run · 9km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:9km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:9km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -1967,8 +2065,12 @@ const PLAN_DATA = [
             "title": "Strength B · Upper · reduced load",
             "sub": "Mass maintenance · does not fatigue the legs",
             "steps": [
-              "e:Full session in the Strength tab → Session B",
-              "n:Saturday is your rest-from-running day. Upper body only, it leaves the legs fresh for Sunday's long run."
+              "e:Bench press or DB chest press · 4 × 6-8",
+              "e:Chest-supported row · 4 × 8",
+              "e:Overhead press · 3 × 8",
+              "e:Lat pulldown or pull-up · 3 × 8",
+              "e:Face pull · 3 × 15",
+              "e:EZ curl + triceps pushdown superset · 3 × 10"
             ],
             "note": "Upper body does not touch running tissue, so it sits safely the day before the long run."
           }
@@ -1982,9 +2084,9 @@ const PLAN_DATA = [
             "id": "w12-sun-lr",
             "km": 18.0,
             "title": "Long Run · 18km",
-            "sub": "Easy · HR 142-160",
+            "sub": "Easy · HR 135-154",
             "steps": [
-              "r:18km easy · HR 142-160 (Z1) · time on feet, no pace target"
+              "r:18km easy · HR 135-154 (Z1) · time on feet, no pace target"
             ],
             "note": "Aerobic base. Keep it genuinely easy, adaptation comes from duration not effort. Fuel from 60min: a gel every 30-35min."
           }
@@ -2010,8 +2112,13 @@ const PLAN_DATA = [
             "title": "Strength A · Lower · reduced load",
             "sub": "Knee and Achilles focus · no run today",
             "steps": [
-              "e:Full session in the Strength tab → Session A",
-              "n:Comes the day after the long run. Keep RPE moderate, movement quality over load. Eccentric calf raises every session, non-negotiable."
+              "e:Eccentric calf raise off step · 3 × 15 · slow lower, non-negotiable",
+              "e:Box squat or goblet squat · 3 × 8-10",
+              "e:Romanian deadlift · 3 × 8",
+              "e:Step-down off a low box · 3 × 10/leg",
+              "e:Single-leg glute bridge · 3 × 12/leg",
+              "e:Tibialis raise · 3 × 20",
+              "e:Dead bug · 3 × 8/side"
             ],
             "note": "Built around the old-knee and Achilles history. If a knee is sore going in, drop the squat pattern and keep the calf, hip and core work."
           }
@@ -2025,12 +2132,12 @@ const PLAN_DATA = [
             "id": "w13-tue-e",
             "km": 12.0,
             "title": "Easy Run · 12km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:12km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:12km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -2045,7 +2152,7 @@ const PLAN_DATA = [
             "sub": "3×8min @ 4:52/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:3 × 8min @ 4:52/km (HR 172-179) · 90s jog recovery",
+              "s:3 × 8min @ 4:52/km (HR 168-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -2060,11 +2167,11 @@ const PLAN_DATA = [
             "id": "w13-thu-e",
             "km": 10.0,
             "title": "Easy Run · 10km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:10km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:10km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -2082,8 +2189,12 @@ const PLAN_DATA = [
             "title": "Strength B · Upper · reduced load",
             "sub": "Mass maintenance · does not fatigue the legs",
             "steps": [
-              "e:Full session in the Strength tab → Session B",
-              "n:Saturday is your rest-from-running day. Upper body only, it leaves the legs fresh for Sunday's long run."
+              "e:Bench press or DB chest press · 4 × 6-8",
+              "e:Chest-supported row · 4 × 8",
+              "e:Overhead press · 3 × 8",
+              "e:Lat pulldown or pull-up · 3 × 8",
+              "e:Face pull · 3 × 15",
+              "e:EZ curl + triceps pushdown superset · 3 × 10"
             ],
             "note": "Upper body does not touch running tissue, so it sits safely the day before the long run."
           }
@@ -2099,8 +2210,8 @@ const PLAN_DATA = [
             "title": "Long Run · 29km",
             "sub": "14km easy + 15km @ MP 5:38/km",
             "steps": [
-              "r:14km easy · HR 142-160 (Z1) · settle and stay relaxed",
-              "s:15km @ marathon pace 5:38/km (HR 162-170, Z2) · finish strong not spent"
+              "r:14km easy · HR 135-154 (Z1) · settle and stay relaxed",
+              "s:15km @ marathon pace 5:38/km (HR 158-167, Z2) · finish strong not spent"
             ],
             "note": "MP block is pace-controlled at target, easy portion is HR-controlled. Cardiac drift in the final stretch at steady pace is normal, do not fight it. This is the session that builds the marathon."
           }
@@ -2126,8 +2237,13 @@ const PLAN_DATA = [
             "title": "Strength A · Lower · reduced load",
             "sub": "Knee and Achilles focus · no run today",
             "steps": [
-              "e:Full session in the Strength tab → Session A",
-              "n:Comes the day after the long run. Keep RPE moderate, movement quality over load. Eccentric calf raises every session, non-negotiable."
+              "e:Eccentric calf raise off step · 3 × 15 · slow lower, non-negotiable",
+              "e:Box squat or goblet squat · 3 × 8-10",
+              "e:Romanian deadlift · 3 × 8",
+              "e:Step-down off a low box · 3 × 10/leg",
+              "e:Single-leg glute bridge · 3 × 12/leg",
+              "e:Tibialis raise · 3 × 20",
+              "e:Dead bug · 3 × 8/side"
             ],
             "note": "Built around the old-knee and Achilles history. If a knee is sore going in, drop the squat pattern and keep the calf, hip and core work."
           }
@@ -2141,12 +2257,12 @@ const PLAN_DATA = [
             "id": "w14-tue-e",
             "km": 10.0,
             "title": "Easy Run · 10km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:10km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:10km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -2161,7 +2277,7 @@ const PLAN_DATA = [
             "sub": "4×5min @ 4:50/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:4 × 5min @ 4:50/km (HR 172-179) · 90s jog recovery",
+              "s:4 × 5min @ 4:50/km (HR 168-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -2176,11 +2292,11 @@ const PLAN_DATA = [
             "id": "w14-thu-e",
             "km": 8.0,
             "title": "Easy Run · 8km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:8km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:8km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -2198,8 +2314,12 @@ const PLAN_DATA = [
             "title": "Strength B · Upper · reduced load",
             "sub": "Mass maintenance · does not fatigue the legs",
             "steps": [
-              "e:Full session in the Strength tab → Session B",
-              "n:Saturday is your rest-from-running day. Upper body only, it leaves the legs fresh for Sunday's long run."
+              "e:Bench press or DB chest press · 4 × 6-8",
+              "e:Chest-supported row · 4 × 8",
+              "e:Overhead press · 3 × 8",
+              "e:Lat pulldown or pull-up · 3 × 8",
+              "e:Face pull · 3 × 15",
+              "e:EZ curl + triceps pushdown superset · 3 × 10"
             ],
             "note": "Upper body does not touch running tissue, so it sits safely the day before the long run."
           }
@@ -2215,8 +2335,8 @@ const PLAN_DATA = [
             "title": "Long Run · 22km",
             "sub": "16km easy + 6km @ MP 5:38/km",
             "steps": [
-              "r:16km easy · HR 142-160 (Z1) · settle and stay relaxed",
-              "s:6km @ marathon pace 5:38/km (HR 162-170, Z2) · finish strong not spent"
+              "r:16km easy · HR 135-154 (Z1) · settle and stay relaxed",
+              "s:6km @ marathon pace 5:38/km (HR 158-167, Z2) · finish strong not spent"
             ],
             "note": "MP block is pace-controlled at target, easy portion is HR-controlled. Cardiac drift in the final stretch at steady pace is normal, do not fight it. This is the session that builds the marathon."
           }
@@ -2242,8 +2362,12 @@ const PLAN_DATA = [
             "title": "Strength B · Upper · reduced load",
             "sub": "Mass maintenance · does not fatigue the legs",
             "steps": [
-              "e:Full session in the Strength tab → Session B",
-              "n:Saturday is your rest-from-running day. Upper body only, it leaves the legs fresh for Sunday's long run."
+              "e:Bench press or DB chest press · 4 × 6-8",
+              "e:Chest-supported row · 4 × 8",
+              "e:Overhead press · 3 × 8",
+              "e:Lat pulldown or pull-up · 3 × 8",
+              "e:Face pull · 3 × 15",
+              "e:EZ curl + triceps pushdown superset · 3 × 10"
             ],
             "note": "Upper body does not touch running tissue, so it sits safely the day before the long run."
           }
@@ -2257,12 +2381,12 @@ const PLAN_DATA = [
             "id": "w15-tue-e",
             "km": 8.0,
             "title": "Easy Run · 8km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:8km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:8km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -2277,7 +2401,7 @@ const PLAN_DATA = [
             "sub": "3×4min @ 4:50/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:3 × 4min @ 4:50/km (HR 172-179) · 90s jog recovery",
+              "s:3 × 4min @ 4:50/km (HR 168-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -2292,11 +2416,11 @@ const PLAN_DATA = [
             "id": "w15-thu-e",
             "km": 7.0,
             "title": "Easy Run · 7km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:7km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:7km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -2316,9 +2440,9 @@ const PLAN_DATA = [
             "id": "w15-sun-lr",
             "km": 16.0,
             "title": "Long Run · 16km",
-            "sub": "Easy · HR 142-160",
+            "sub": "Easy · HR 135-154",
             "steps": [
-              "r:16km easy · HR 142-160 (Z1) · time on feet, no pace target"
+              "r:16km easy · HR 135-154 (Z1) · time on feet, no pace target"
             ],
             "note": "Aerobic base. Keep it genuinely easy, adaptation comes from duration not effort. Fuel from 60min: a gel every 30-35min."
           }
@@ -2346,12 +2470,12 @@ const PLAN_DATA = [
             "id": "w16-tue-e",
             "km": 7.0,
             "title": "Easy Run · 7km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:7km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:7km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -2366,7 +2490,7 @@ const PLAN_DATA = [
             "sub": "2×6min @ 4:55/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:2 × 6min @ 4:55/km (HR 172-179) · 2min jog recovery",
+              "s:2 × 6min @ 4:55/km (HR 168-176) · 2min jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -2381,11 +2505,11 @@ const PLAN_DATA = [
             "id": "w16-thu-e",
             "km": 6.0,
             "title": "Easy Run · 6km",
-            "sub": "Zone 1 · HR 142-160",
+            "sub": "Zone 1 · HR 135-154",
             "steps": [
-              "r:6km easy · HR 142-160 (Z1) · conversational throughout"
+              "r:6km easy · HR 135-154 (Z1) · conversational throughout"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -2405,9 +2529,9 @@ const PLAN_DATA = [
             "id": "w16-sun-lr",
             "km": 13.0,
             "title": "Long Run · 13km",
-            "sub": "Easy · HR 142-160",
+            "sub": "Easy · HR 135-154",
             "steps": [
-              "r:13km easy · HR 142-160 (Z1) · time on feet, no pace target"
+              "r:13km easy · HR 135-154 (Z1) · time on feet, no pace target"
             ],
             "note": "Aerobic base. Keep it genuinely easy, adaptation comes from duration not effort. Fuel from 60min: a gel every 30-35min."
           }
@@ -2435,12 +2559,12 @@ const PLAN_DATA = [
             "id": "w17-tue-e",
             "km": 6.0,
             "title": "Easy Run · 6km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:6km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:6km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -2456,12 +2580,12 @@ const PLAN_DATA = [
             "id": "w17-thu-e",
             "km": 5.0,
             "title": "Easy Run · 5km",
-            "sub": "Zone 1 · HR 142-160 + 4 strides",
+            "sub": "Zone 1 · HR 135-154 + 4 strides",
             "steps": [
-              "r:5km easy · HR 142-160 (Z1) · conversational throughout",
+              "r:5km easy · HR 135-154 (Z1) · conversational throughout",
               "s:4 × 20s strides after the run · relaxed and fast, full recovery between"
             ],
-            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (142-160) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
+            "note": "Easy is a state, not a pace. If HR sits in Zone 1 (135-154) you are running correctly whatever the watch says. On a warm evening that might be 7:00/km, on a fresh morning 6:15/km. Both are right."
           }
         ]
       },
@@ -2484,7 +2608,7 @@ const PLAN_DATA = [
             "sub": "Race day · 3:57-3:59:30 · 5:37-5:41/km",
             "steps": [
               "w:Wake 3hr before. Toast and jam, banana, one coffee. Warm-up: leg swings, 5min jog, 3 strides.",
-              "r:Phase 1 (0-8km): 5:43/km, disciplined, let it feel too easy. Phase 2 (8-32km): 5:38/km, lock the rhythm. Phase 3 (32-42.2km): hold or push, defend 5:41/km.",
+              "r:Phase 1 (0-5km): 5:44/km, controlled, let it feel too easy. Phase 2 (5-21km): 5:39/km, settle at goal pace. Phase 3 (21-35km): 5:38/km, hold through the undulations. Phase 4 (35-42.2km): defend 5:39/km, push only if strong.",
               "c:Keep walking after the line. Fluids, then food within the hour."
             ],
             "note": "17 weeks of work comes down to patience in the first half. The HM split should read around 1:59-2:00. That is correct for a sub-4 run. Do not chase a faster first half."
@@ -2551,7 +2675,7 @@ function getWeekTag(wk){if(!wk.tag)return'';const m={'Deload':'<span class="wtag
 function renderWeek(wk,i){
   const wid='wk'+(i+1);
   const dh=wk.days.map(d=>renderDayRow(d.d,wid,(planState[wid]&&planState[wid][d.d])||d.sessions.map(s=>s.id))).join('');
-  return`<div class="week-card phase-${wk.phase}" data-week="${wid}" data-phase="${wk.phase}"><div class="week-bg-num">W${String(wk.n).padStart(2,'0')}</div><div class="week-header" onclick="toggleWeek(this)"><div class="week-h-left"><div class="week-num-row">Week ${wk.n} ${getWeekTag(wk)} <span class="week-dates">${wk.dates}</span></div><div class="week-desc">${wk.desc}</div></div><div class="week-h-right"><div style="display:flex;flex-direction:column;align-items:flex-end;gap:3px"><div id="compl-${wid}" class="week-compl"></div><div style="display:flex;align-items:baseline;gap:3px"><div class="week-km-big">${wk.km}</div><div class="week-km-lbl">km</div></div></div><button class="ea-add-btn" onclick="eaOpenAdd('${wid}',event)" aria-label="Add session to week">+</button><div class="week-chevron">▾</div></div><div class="wk-prog-wrap"><div class="wk-prog-labels"><span class="wk-prog-done" id="wkprog-done-${wid}">0km done</span><span class="wk-prog-total" id="wkprog-total-${wid}">— km running</span></div><div class="wk-prog-track"><div class="wk-prog-fill" id="wkprog-${wid}"></div></div></div></div><div class="week-body" style="display:none" data-week="${wid}">${dh}</div></div>`;
+  return`<div class="week-card phase-${wk.phase}" data-week="${wid}" data-phase="${wk.phase}"><div class="week-bg-num">W${String(wk.n).padStart(2,'0')}</div><div class="week-header" onclick="toggleWeek(this)"><div class="week-h-left"><div class="week-num-row">Week ${wk.n} ${getWeekTag(wk)} <span class="week-dates">${wk.dates}</span></div><div class="week-desc">${wk.desc}</div></div><div class="week-h-right"><div style="display:flex;flex-direction:column;align-items:flex-end;gap:3px"><div id="compl-${wid}" class="week-compl"></div><div style="display:flex;align-items:baseline;gap:3px"><div class="week-km-big">${wk.km}</div><div class="week-km-lbl">km</div></div></div><button class="ea-add-btn" onclick="eaOpenAdd('${wid}',event)" aria-label="Add session to week">+</button><div class="week-chevron">▾</div></div><div class="wk-prog-wrap"><div class="wk-prog-labels"><span class="wk-prog-done" id="wkprog-done-${wid}">0km done</span><span class="wk-prog-total" id="wkprog-total-${wid}">– km running</span></div><div class="wk-prog-track"><div class="wk-prog-fill" id="wkprog-${wid}"></div></div></div></div><div class="week-body" style="display:none" data-week="${wid}">${dh}</div></div>`;
 }
 const PHASE_MAP={'base':['base','deload-base'],'threshold-ph':['threshold-ph','deload-threshold'],'specific':['specific'],'taper':['taper','race-wk']};
 let currentPhase='base';
@@ -2651,7 +2775,7 @@ window.eaDeleteSession=function(){var sid=_sheetSid;closeSheet();if(!sid||!sid.s
 window.switchTab=function(name,btn){document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));document.getElementById('panel-'+name).classList.add('active');btn.classList.add('active');};
 window.switchStrength=function(tab,btn){document.querySelectorAll('.str-panel').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.str-tab').forEach(b=>{b.classList.remove('active-a');b.classList.remove('active-b');});document.getElementById('str-'+tab).classList.add('active');btn.classList.add('active-'+tab);};
 window.switchNotes=function(sec,btn){document.querySelectorAll('.notes-section').forEach(s=>s.classList.remove('active'));document.querySelectorAll('.notes-sub-btn').forEach(b=>b.classList.remove('active'));document.getElementById('notes-'+sec).classList.add('active');btn.classList.add('active');};
-window.saveState=async function(){const btn=document.getElementById('saveBtn');btn.textContent='Saving...';btn.disabled=true;try{if(window.fbSave)await window.fbSave({planState,completionState,customSessions:CUSTOM_SESSIONS,sessionOverrides:SESSION_OVERRIDES,ts:Date.now()});btn.textContent='Saved ✓';btn.style.borderColor='var(--base)';btn.style.color='var(--base)';setTimeout(()=>{btn.textContent='Save changes';btn.style.borderColor='';btn.style.color='';btn.disabled=false;document.getElementById('saveBarEl').classList.add('hidden');},1800);}catch(e){btn.textContent='Error — try again';btn.disabled=false;console.error(e);}};
+window.saveState=async function(){const btn=document.getElementById('saveBtn');btn.textContent='Saving...';btn.disabled=true;try{if(window.fbSave)await window.fbSave({planState,completionState,customSessions:CUSTOM_SESSIONS,sessionOverrides:SESSION_OVERRIDES,ts:Date.now()});btn.textContent='Saved ✓';btn.style.borderColor='var(--base)';btn.style.color='var(--base)';setTimeout(()=>{btn.textContent='Save changes';btn.style.borderColor='';btn.style.color='';btn.disabled=false;document.getElementById('saveBarEl').classList.add('hidden');},1800);}catch(e){btn.textContent='Error – try again';btn.disabled=false;console.error(e);}};
 function boot(){renderPlanForPhase('base');let fbApplied=false;async function applyFB(){if(fbApplied)return;fbApplied=true;try{if(!window.fbLoad)return;const data=await window.fbLoad();if(data){if(data.planState){Object.keys(data.planState).forEach(function(k){planState[k]=data.planState[k];});}if(data.completionState)completionState=data.completionState;if(data.customSessions){Object.keys(data.customSessions).forEach(function(k){CUSTOM_SESSIONS[k]=data.customSessions[k];SESSION_MAP[k]=data.customSessions[k];});}if(data.sessionOverrides){Object.keys(data.sessionOverrides).forEach(function(k){SESSION_OVERRIDES[k]=data.sessionOverrides[k];var sv=SESSION_MAP[k];if(sv){sv.title=data.sessionOverrides[k].title;if(data.sessionOverrides[k].sub!==undefined)sv.sub=data.sessionOverrides[k].sub;}});}if(data.strava_completed_dates&&Array.isArray(data.strava_completed_dates)){const dateMap=buildDateSessionMap();data.strava_completed_dates.forEach(function(date){(dateMap[date]||[]).forEach(function(sid){if(!completionState[sid])completionState[sid]='done';});});}renderPlanForPhase(currentPhase);}}catch(e){console.log('Firebase load skipped:',e);}}window.addEventListener('firebaseReady',applyFB);if(window.fbLoad)applyFB();}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 
@@ -2722,7 +2846,7 @@ function eaFmLong(isAdd){
   var on=eaMpOn;
   return h+'<div class="ea-body">'+bk+'<div class="ea-sec"><div class="ea-sh2"><div class="ea-bar" style="background:var(--easy-col)"></div><div class="ea-sl">Easy portion</div></div><div class="ea-frow"><input class="ea-fi" style="width:60px" id="ea-easy" value="'+(isAdd?10:13)+'"><span class="ea-flbl">km \xb7 Zone 2</span></div></div><div class="ea-sec"><div class="ea-sh2"><div class="ea-bar" style="background:var(--longrun-col)"></div><div class="ea-sl">Marathon pace block</div></div><div class="ea-mtr"><span style="font-size:0.85rem">Include MP block</span><div class="ea-ttrk'+(on?'':' off')+'" id="ea-mp-t" onclick="eaToggleMp()"><div class="ea-tknb"></div></div></div><div class="ea-mpf" id="ea-mp-f" style="display:'+(on?'block':'none')+'"><div class="ea-rg" style="grid-template-columns:1fr 1fr;margin-bottom:4px"><div class="ea-rc"><div class="ea-rl">MP distance</div><input class="ea-fi" id="ea-mp-km" value="'+(isAdd?4:6)+'"></div><div class="ea-rc"><div class="ea-rl">Target pace</div><input class="ea-pi" id="ea-mp-pace" value="'+(P.MP||P['MP-A']||'4:30/km')+'"></div></div><div class="ea-pn">\u26a1 Pre-filled from Goal A pace</div></div></div>'+rs+'</div>'+eaFoot(isAdd?'Add session':'Save','eaSave(\'long\')',false);
 }
-function eaFmReadonly(){var s=SESSION_MAP[eaSid];var t=s?s.t:'strength';return eaEHead(t==='strength'?'var(--strength-col)':'var(--dim)',t+' session','Strength session','Edit exercises in the Strength tab')+'<div class="ea-body" style="color:var(--dim);font-size:0.85rem;line-height:1.6">Gym sessions use the shared Strength A/B layout. Change exercises in the Strength tab — updates apply across all weeks.</div><div class="ea-foot"><button class="ea-bp" onclick="eaClose()">Got it</button></div>';}
+function eaFmReadonly(){var s=SESSION_MAP[eaSid];var t=s?s.t:'strength';return eaEHead(t==='strength'?'var(--strength-col)':'var(--dim)',t+' session','Strength session','Edit exercises in the Strength tab')+'<div class="ea-body" style="color:var(--dim);font-size:0.85rem;line-height:1.6">Gym sessions use the shared Strength A/B layout. Change exercises in the Strength tab – updates apply across all weeks.</div><div class="ea-foot"><button class="ea-bp" onclick="eaClose()">Got it</button></div>';}
 window.eaPickTier=function(btn,t){eaTier=t;document.querySelectorAll('.ea-tp').forEach(function(e){e.classList.remove('sel');});btn.classList.add('sel');var p=document.getElementById('ea-pace');var pn=document.querySelector('.ea-pn');var P=getEaPaces();if(p)p.value=P[t]||t;if(pn)pn.innerHTML='\u26a1 Pre-filled from plan '+t+' target';};
 window.eaToggleMp=function(){eaMpOn=!eaMpOn;var tr=document.getElementById('ea-mp-t');var f=document.getElementById('ea-mp-f');if(tr)tr.className='ea-ttrk'+(eaMpOn?'':' off');if(f)f.style.display=eaMpOn?'block':'none';};
 window.eaGoStep=function(n){eaStep=n;eaRender();};
@@ -2766,7 +2890,7 @@ function eaUpdateCard(type){
 // ── END EDIT / ADD SESSION FEATURE ─────────────────────────────────────────
 
 // ══════════════════════════════════════════════════
-//  TODAY TAB (added) — live daily home view
+//  TODAY TAB (added) – live daily home view
 // ══════════════════════════════════════════════════
 var PHASE_NAME_MAP={'base':'Base','deload-base':'Base','threshold-ph':'Threshold','deload-threshold':'Threshold','specific':'Specific','taper':'Taper','race-wk':'Race'};
 var T_PRIO={quality:0,race:1,long:2,easy:3,strength:4};
@@ -2851,8 +2975,8 @@ function renderToday(){
   if(pos.status==='pre'){heroLabel='Your first session';statusNote=' · plan starts in '+pos.daysToStart+' days';banner='Plan starts '+new Date(DATES[0][0]+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+' · '+pos.daysToStart+' days to go';}
   else if(pos.status==='post'){heroLabel='Plan complete';}
   var heroHtml;
-  if(pos.status==='post'){heroHtml='<div class="thero" style="border-left-color:var(--race-col);padding:20px 16px"><div class="thero-title">Plan complete</div><div class="thero-sub" style="margin-bottom:0">'+PLAN_DATA.length+' weeks done. However race day went — that was a serious block of work.</div></div>';}
-  else if(!primary){heroHtml='<div class="thero" style="border-left-color:var(--border);padding:20px 16px"><div class="thero-title">Rest day</div><div class="thero-sub" style="margin-bottom:0">Full recovery — nothing scheduled. Recovery is where the adaptation happens.</div></div>';}
+  if(pos.status==='post'){heroHtml='<div class="thero" style="border-left-color:var(--race-col);padding:20px 16px"><div class="thero-title">Plan complete</div><div class="thero-sub" style="margin-bottom:0">'+PLAN_DATA.length+' weeks done. However race day went – that was a serious block of work.</div></div>';}
+  else if(!primary){heroHtml='<div class="thero" style="border-left-color:var(--border);padding:20px 16px"><div class="thero-title">Rest day</div><div class="thero-sub" style="margin-bottom:0">Full recovery – nothing scheduled. Recovery is where the adaptation happens.</div></div>';}
   else{heroHtml=tHero(primary,banner);}
   var secHtml=(primary&&secondary.length)?('<div class="tlabel" style="margin-top:-4px">Also '+(pos.status==='pre'?'on day one':'today')+'</div>'+secondary.map(tSec).join('')+'<div style="height:6px"></div>'):'';
   // week strip
