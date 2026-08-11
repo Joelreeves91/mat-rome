@@ -421,9 +421,9 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15
     <div class="pace-card"><div class="pace-name">Easy / Long Run</div><div class="pace-val vc-easy">HR 135–153</div><div class="pace-sub">Zone 2 into low Zone 3 · HR controls, pace describes</div></div>
     <div class="pace-card"><div class="pace-name">Marathon Pace</div><div class="pace-val vc-mp">5:24/km</div><div class="pace-sub">Watch target · 5:27/km chip · 3:50 goal · HR Zone 3–4</div></div>
     <div class="pace-card"><div class="pace-name">Threshold Tier 1</div><div class="pace-val vc-thr">5:00–5:05/km</div><div class="pace-sub">Weeks 3–4 · HR 169–176 (Z4)</div></div>
-    <div class="pace-card"><div class="pace-name">Threshold Tier 2</div><div class="pace-val vc-thr">4:55–5:00/km</div><div class="pace-sub">Weeks 5–6 · HR 169–176 (Z4)</div></div>
-    <div class="pace-card"><div class="pace-name">Threshold Tier 3</div><div class="pace-val vc-thr">4:42–4:46/km</div><div class="pace-sub">Weeks 9–13 · recalibrated post-10k · HR 169–176 (Z4)</div></div>
-    <div class="pace-card"><div class="pace-name">Threshold Tier 4</div><div class="pace-val vc-thr">4:37–4:41/km</div><div class="pace-sub">Weeks 14–15 sharpener · peak pace</div></div>
+    <div class="pace-card"><div class="pace-name">Threshold Tier 2</div><div class="pace-val vc-thr">4:55–5:00/km</div><div class="pace-sub">Weeks 5–9 · HR 169–176 (Z4)</div></div>
+    <div class="pace-card"><div class="pace-name">Threshold Tier 3</div><div class="pace-val vc-thr">4:42–4:46/km</div><div class="pace-sub">Weeks 10–13 · HR 169–176 (Z4)</div></div>
+    <div class="pace-card"><div class="pace-name">Threshold Tier 4</div><div class="pace-val vc-thr">4:37–4:41/km</div><div class="pace-sub">Weeks 14–16 sharpener · peak pace</div></div>
     <div class="pace-card"><div class="pace-name">Strides</div><div class="pace-val vc-spec">~4:00 feel</div><div class="pace-sub">Zone 5 touches · neuromuscular</div></div>
     <div class="pace-card"><div class="pace-name">B-Race 10k Result</div><div class="pace-val vc-mp">47:23</div><div class="pace-sub">9 Aug · 46:40 GAP · checkpoint passed</div></div>
   </div>
@@ -431,9 +431,9 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15
   <table class="n-table">
     <tr><th>Phase</th><th>Weeks</th><th>T-Pace</th><th>Rationale</th></tr>
     <tr><td>Base</td><td>3–4</td><td class="mono">5:00–5:05/km</td><td>VDOT 41 anchor, conservative reintroduction</td></tr>
-    <tr><td>Threshold</td><td>5–6</td><td class="mono">4:55–5:00/km</td><td>Tightened as the base rose (pre-checkpoint)</td></tr>
-    <tr><td>Specific</td><td>9–13</td><td class="mono">4:42–4:46/km</td><td>Recalibrated after Burnham Beeches (46:40 GAP)</td></tr>
-    <tr><td>Taper sharpener</td><td>14–15</td><td class="mono">4:37–4:41/km</td><td>Final quality touch before the race</td></tr>
+    <tr><td>Threshold</td><td>5–9</td><td class="mono">4:55–5:00/km</td><td>Tighten as the base rises; week 9 re-enters here post-deload</td></tr>
+    <tr><td>Specific</td><td>10–13</td><td class="mono">4:42–4:46/km</td><td>Recalibrated after Burnham Beeches (46:40 GAP)</td></tr>
+    <tr><td>Taper sharpener</td><td>14–16</td><td class="mono">4:37–4:41/km</td><td>Final quality touch before the race</td></tr>
   </table>
   <div class="zones-title">Heart Rate Zones · Garmin Karvonen, 5-zone (MHR 190 / RHR 53)</div>
   <div class="zone-rows">
@@ -940,11 +940,11 @@ const PLAN_DATA = [
             "t": "quality",
             "id": "w3-wed-q",
             "km": 7.1,
-            "title": "Threshold T1",
-            "sub": "3×6min @ 5:02/km",
+            "title": "Threshold Intervals · 3×6min",
+            "sub": "3×6min @ 5:00–5:05/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:3 × 6min @ 5:02/km (HR 169-176) · 90s jog recovery",
+              "s:3 × 6min @ 5:00–5:05/km (HR 169-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -1186,11 +1186,11 @@ const PLAN_DATA = [
             "t": "quality",
             "id": "w5-wed-q",
             "km": 8.4,
-            "title": "Threshold T2",
-            "sub": "4×6min @ 4:57/km",
+            "title": "Threshold Intervals · 4×6min",
+            "sub": "4×6min @ 4:55–5:00/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:4 × 6min @ 4:57/km (HR 169-176) · 90s jog recovery",
+              "s:4 × 6min @ 4:55–5:00/km (HR 169-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -1310,11 +1310,11 @@ const PLAN_DATA = [
             "t": "quality",
             "id": "w6-wed-q",
             "km": 9.5,
-            "title": "Threshold T2",
-            "sub": "3×10min @ 5:00/km",
+            "title": "Sustained Threshold · 3×10min",
+            "sub": "3×10min @ 4:55–5:00/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:3 × 10min @ 5:00/km (HR 169-176) · 2min jog recovery",
+              "s:3 × 10min @ 4:55–5:00/km (HR 169-176) · 2min jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -1647,11 +1647,11 @@ const PLAN_DATA = [
             "t": "quality",
             "id": "w9-wed-q",
             "km": 10.0,
-            "title": "Threshold T2",
-            "sub": "4×8min @ 4:48/km",
+            "title": "Sustained Threshold · 4×8min",
+            "sub": "4×8min @ 4:55–5:00/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:4 × 8min @ 4:48/km (HR 169-176) · 90s jog recovery",
+              "s:4 × 8min @ 4:55–5:00/km (HR 169-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -1707,10 +1707,10 @@ const PLAN_DATA = [
             "id": "w9-sun-lr",
             "km": 22.0,
             "title": "Long Run · 22km",
-            "sub": "15km easy + 7km @ MP 5:26/km",
+            "sub": "15km easy + 7km @ MP 5:24/km",
             "steps": [
               "r:15km easy · HR 135-153 (Z2) · settle and stay relaxed",
-              "s:7km @ marathon pace 5:26/km (HR 160-168, Z3-4) · finish strong not spent"
+              "s:7km @ marathon pace 5:24/km (HR 160-168, Z3-4) · finish strong not spent"
             ],
             "note": "MP block is pace-controlled at target, easy portion is HR-controlled. Cardiac drift in the final stretch at steady pace is normal, do not fight it. This is the session that builds the marathon."
           }
@@ -1772,11 +1772,11 @@ const PLAN_DATA = [
             "t": "quality",
             "id": "w10-wed-q",
             "km": 10.1,
-            "title": "Threshold T3",
-            "sub": "4×8min @ 4:45/km",
+            "title": "Sustained Threshold · 4×8min",
+            "sub": "4×8min @ 4:42–4:46/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:4 × 8min @ 4:45/km (HR 169-176) · 90s jog recovery",
+              "s:4 × 8min @ 4:42–4:46/km (HR 169-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -1832,10 +1832,10 @@ const PLAN_DATA = [
             "id": "w10-sun-lr",
             "km": 24.0,
             "title": "Long Run · 24km",
-            "sub": "15km easy + 9km @ MP 5:25/km",
+            "sub": "15km easy + 9km @ MP 5:24/km",
             "steps": [
               "r:15km easy · HR 135-153 (Z2) · settle and stay relaxed",
-              "s:9km @ marathon pace 5:25/km (HR 160-168, Z3-4) · finish strong not spent"
+              "s:9km @ marathon pace 5:24/km (HR 160-168, Z3-4) · finish strong not spent"
             ],
             "note": "MP block is pace-controlled at target, easy portion is HR-controlled. Cardiac drift in the final stretch at steady pace is normal, do not fight it. This is the session that builds the marathon."
           }
@@ -1897,11 +1897,11 @@ const PLAN_DATA = [
             "t": "quality",
             "id": "w11-wed-q",
             "km": 9.6,
-            "title": "Threshold T3",
-            "sub": "2×15min @ 4:46/km",
+            "title": "Sustained Threshold · 2×15min",
+            "sub": "2×15min @ 4:42–4:46/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:2 × 15min @ 4:46/km (HR 169-176) · 3min jog recovery",
+              "s:2 × 15min @ 4:42–4:46/km (HR 169-176) · 3min jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -2022,11 +2022,11 @@ const PLAN_DATA = [
             "t": "quality",
             "id": "w12-wed-q",
             "km": 7.2,
-            "title": "Threshold T3",
-            "sub": "3×6min @ 4:44/km",
+            "title": "Threshold Intervals · 3×6min",
+            "sub": "3×6min @ 4:42–4:46/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:3 × 6min @ 4:44/km (HR 169-176) · 90s jog recovery",
+              "s:3 × 6min @ 4:42–4:46/km (HR 169-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -2146,11 +2146,11 @@ const PLAN_DATA = [
             "t": "quality",
             "id": "w13-wed-q",
             "km": 8.4,
-            "title": "Threshold T3",
-            "sub": "3×8min @ 4:44/km",
+            "title": "Sustained Threshold · 3×8min",
+            "sub": "3×8min @ 4:42–4:46/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:3 × 8min @ 4:44/km (HR 169-176) · 90s jog recovery",
+              "s:3 × 8min @ 4:42–4:46/km (HR 169-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -2271,11 +2271,11 @@ const PLAN_DATA = [
             "t": "quality",
             "id": "w14-wed-q",
             "km": 7.7,
-            "title": "Threshold T4",
-            "sub": "4×5min @ 4:40/km",
+            "title": "Threshold Intervals · 4×5min",
+            "sub": "4×5min @ 4:37–4:41/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:4 × 5min @ 4:40/km (HR 169-176) · 90s jog recovery",
+              "s:4 × 5min @ 4:37–4:41/km (HR 169-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -2395,11 +2395,11 @@ const PLAN_DATA = [
             "t": "quality",
             "id": "w15-wed-q",
             "km": 6.0,
-            "title": "Threshold T4",
-            "sub": "3×4min @ 4:38/km",
+            "title": "Threshold Intervals · 3×4min",
+            "sub": "3×4min @ 4:37–4:41/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:3 × 4min @ 4:38/km (HR 169-176) · 90s jog recovery",
+              "s:3 × 4min @ 4:37–4:41/km (HR 169-176) · 90s jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -2484,11 +2484,11 @@ const PLAN_DATA = [
             "t": "quality",
             "id": "w16-wed-q",
             "km": 5.9,
-            "title": "Threshold T4",
-            "sub": "2×6min @ 4:44/km",
+            "title": "Threshold Intervals · 2×6min",
+            "sub": "2×6min @ 4:37–4:41/km",
             "steps": [
               "w:2.0km warm-up easy building to steady · then 3-4 strides",
-              "s:2 × 6min @ 4:44/km (HR 169-176) · 2min jog recovery",
+              "s:2 × 6min @ 4:37–4:41/km (HR 169-176) · 2min jog recovery",
               "c:1.5km cool-down easy"
             ],
             "note": "Comfortably hard, not a race. You should manage a short sentence, not a conversation. If pace drifts, ease 5 sec/km and hold the effort, not the number."
@@ -2780,7 +2780,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 (function(){function tick(){var race=new Date("2026-10-18T09:00:00");var now=new Date(),diff=Math.max(0,race-now),days=Math.floor(diff/86400000),g=function(id){return document.getElementById(id);};if(g('cdDays'))g('cdDays').textContent=days;if(g('cdWeeks'))g('cdWeeks').textContent=Math.floor(days/7);if(g('cdMonths'))g('cdMonths').textContent=Math.floor(days/30.44);}tick();setInterval(tick,60000);})();
 
 // ── EDIT / ADD SESSION FEATURE ─────────────────────────────────────────────
-window.EA_PACES={T1:'5:02/km',T2:'4:57/km',T3:'4:44/km',T4:'4:39/km',MP:'5:24/km'};
+window.EA_PACES={T1:'5:00–5:05/km',T2:'4:55–5:00/km',T3:'4:42–4:46/km',T4:'4:37–4:41/km',MP:'5:24/km'};
 (function(){
 var eaMode='',eaStep=1,eaWid='',eaDay='',eaType='',eaTier='T3',eaMpOn=true,eaSid='';
 function getEaPaces(){return window.EA_PACES||{T1:'4:18/km',T2:'4:13/km',T3:'4:10/km',T4:'4:05/km',MP:'4:30/km'};}
