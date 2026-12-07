@@ -1,9 +1,9 @@
-# Mathew Harman - Abingdon Marathon - no Strava, manual session ticking only.
-# No environment variables required. The Firebase web config is baked into index.html
-# (Firebase web API keys are public identifiers, secured by Firestore rules, not secrets).
+[build]
+  functions = "netlify/functions"
 
 [build.environment]
-  SECRETS_SCAN_OMIT_KEYS = "FIREBASE_API_KEY,FIREBASE_PROJECT_ID,PLAN_ID"
+  SECRETS_SCAN_SMART_DETECTION_OMIT_VALUES = "AIzaSyC5QoBcLCQR-YwDzLL9FSuHtYd2LbzSHDQ"
+  SECRETS_SCAN_OMIT_KEYS = "FIREBASE_API_KEY,FIREBASE_PROJECT_ID,PLAN_ID,STRAVA_VERIFY_TOKEN"
 
 [[headers]]
   for = "/sw.js"

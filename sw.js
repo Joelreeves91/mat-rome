@@ -1,4 +1,4 @@
-const CACHE = 'running-plan-v1';
+const CACHE = 'plan-mathew-rome-2027-2fnbj-531c089c55';
 const PRECACHE = ['/', '/manifest.json', '/icon-192.png', '/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(PRECACHE).catch(()=>{})).then(()=>self.skipWaiting()));

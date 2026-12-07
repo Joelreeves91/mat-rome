@@ -1,14 +1,24 @@
 {
-  "name": "Mathew Harman \u2013 Abingdon Marathon",
-  "short_name": "Abingdon",
-  "description": "17-week training plan \u00b7 Abingdon Marathon \u00b7 18 Oct 2026",
+  "name": "Mat - Rome Marathon",
+  "short_name": "Rome",
+  "description": "Training plan \u00b7 Run Rome The Marathon \u00b7 Sun 14 Mar 2027",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0d1117",
   "theme_color": "#0d1117",
   "orientation": "portrait-primary",
   "icons": [
-    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
